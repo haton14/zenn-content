@@ -52,22 +52,22 @@ $ vi ~/.zshrc
 ### intel Mac
 
 ```bash
-wget https://go.dev/dl/go1.24.5.darwin-amd64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.24.5.darwin-amd64.tar.gz
+wget https://go.dev/dl/go1.25.0.darwin-amd64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.25.0.darwin-amd64.tar.gz
 ```
 
 ### M1, M2 Mac
 
 ```bash
-wget https://go.dev/dl/go1.24.5.darwin-arm64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.24.5.darwin-arm64.tar.gz
+wget https://go.dev/dl/go1.25.0.darwin-arm64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.25.0.darwin-arm64.tar.gz
 ```
 
 ### Linux
 
 ```bash
-wget https://go.dev/dl/go1.24.5.linux-amd64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.24.5.linux-amd64.tar.gz
+wget https://go.dev/dl/go1.25.0.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.25.0.linux-amd64.tar.gz
 ```
 
 `.zshenv`or`.bashrc`or`.profile`にPATHを追記する。
